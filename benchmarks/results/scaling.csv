@@ -1,0 +1,23 @@
+claims,file,sentences,daa_total_ms,divide_conquer_ms,dynamic_programming_ms,flow_ms,graph_ms,greedy_ms,mincut_dagdp_ms,pipeline_s,searching_ms,sorting_ms
+35,Surbhit_Impex_Pvt_Ltd_vs_Commissioner_Of_Customs_Nhava_Sheva_I_on_6_February_2026.PDF,108,20.06,0.7,7.58,0.09,0.48,0.06,0.71,64.35,10.01,0.43
+63,Shibu_Barman_Kubal_vs_State_Of_West_Bengal_on_6_February_2026 (1).PDF,217,42.9,1.6,16.72,0.33,1.19,0.29,2.91,123.64,18.63,1.23
+63,Shibu_Barman_Kubal_vs_State_Of_West_Bengal_on_6_February_2026.PDF,217,41.51,1.64,15.32,0.34,1.12,0.14,3.04,115.02,18.65,1.26
+65,State_Nct_Of_Delhi_vs_Miraj_Imraj_on_4_February_2026.PDF,226,45.53,1.98,16.06,0.54,1.99,0.18,3.18,120.77,20.04,1.56
+75,Smti_Prabha_Rani_Das_vs_Shekhar_Jagdish_Prasad_Tewari_And_on_4_February_2026.PDF,290,42.23,2.42,11.39,0.46,1.98,0.26,2.57,155.05,21.11,2.04
+99,Ajay_vs_State_Anr_on_9_February_2026 (1).PDF,325,41.57,1.59,17.82,0.84,1.44,0.13,2.62,97.53,15.79,1.34
+99,Ajay_vs_State_Anr_on_9_February_2026.PDF,325,60.9,2.32,27.61,1.19,1.88,0.19,3.62,111.36,22.15,1.94
+138,Mohd_Shadab_vs_The_State_Of_Nct_Of_Delhi_on_9_February_2026 (1).PDF,351,65.89,2.95,24.6,1.33,2.55,0.37,3.56,180.83,27.88,2.65
+138,Mohd_Shadab_vs_The_State_Of_Nct_Of_Delhi_on_9_February_2026.PDF,351,65.51,3.01,25.02,1.31,2.47,0.27,3.6,179.5,27.25,2.58
+103,Vikash_Kumar_vs_Kolkata_Prev_on_6_February_2026 (1).PDF,351,41.19,1.66,11.39,0.45,1.28,0.2,2.88,136.88,21.89,1.44
+101,Vikash_Kumar_vs_Kolkata_Prev_on_6_February_2026 (2).PDF,351,40.51,1.55,10.79,0.4,1.16,0.18,2.56,137.25,22.52,1.35
+101,Vikash_Kumar_vs_Kolkata_Prev_on_6_February_2026.PDF,351,46.66,1.75,11.68,0.48,1.38,0.15,2.81,136.61,26.91,1.5
+163,State_vs_Ritu_Raj_Thakur_on_5_February_2026.PDF,396,45.27,1.79,16.9,0.62,1.6,0.18,3.2,135.2,19.41,1.57
+131,State_vs_Rakesh_Arora_Tipu_And_Ors_on_9_February_2026.PDF,546,36.52,2.47,8.81,0.53,2.33,0.17,3.7,151.01,16.47,2.04
+344,State_vs_Irfan_Furkan_on_4_February_2026.PDF,1121,44.25,2.77,9.35,0.66,2.26,0.28,4.01,339.74,22.27,2.65
+306,Cbi_vs_Kishan_Sresth_And_Ors_on_17_May_2024.PDF,1129,102.66,6.11,27.77,2.36,4.92,0.47,8.8,883.52,46.68,5.55
+363,Addl_District_And_Sessions_Judge_vs_Jayban_Adivasi_Jay_Singh_on_6_February_2026 (1).PDF,1202,90.97,2.78,31.33,2.95,2.83,0.22,5.93,501.0,42.35,2.58
+363,Addl_District_And_Sessions_Judge_vs_Jayban_Adivasi_Jay_Singh_on_6_February_2026.PDF,1202,86.86,2.67,29.5,2.61,2.16,0.22,5.34,475.06,41.7,2.66
+384,Mr_Jayban_Adivasi_Jay_Singh_vs_The_State_Of_Karnataka_on_6_February_2026 (1).PDF,1202,181.94,6.38,59.91,6.0,5.0,0.66,14.6,783.19,82.91,6.48
+384,Mr_Jayban_Adivasi_Jay_Singh_vs_The_State_Of_Karnataka_on_6_February_2026.PDF,1202,181.45,6.16,60.56,5.75,4.41,0.6,14.64,786.98,83.48,5.85
+384,Mrmr_Mukesh_Singh_vs_The_State_Of_Karnataka_on_6_February_2026.PDF,1202,237.83,5.91,112.13,6.22,4.86,0.92,18.85,776.02,82.99,5.95
+275,Laxman_Kumar_Pradhan_vs_State_Of_Odisha_on_4_November_2024.PDF,1329,152.31,6.8,32.94,1.98,5.27,0.56,9.81,741.21,88.67,6.28

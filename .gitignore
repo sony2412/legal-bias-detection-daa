@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pkl
+forensic_dataset/*.pdf
+forensic_dataset/*.PDF
+forensic_dataset/*_bias_report.csv
+ajay_check.csv
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments
+venv/
+env/
+.venv/
+
+# Generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/

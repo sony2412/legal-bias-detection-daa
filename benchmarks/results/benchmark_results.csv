@@ -1,0 +1,73 @@
+study,algorithm,n,ms
+Searching (60 patterns): text size grows,naive (P scans),200,1.086
+Searching (60 patterns): text size grows,Aho-Corasick (1 scan),200,2.86
+Searching (60 patterns): text size grows,naive (P scans),400,2.722
+Searching (60 patterns): text size grows,Aho-Corasick (1 scan),400,5.605
+Searching (60 patterns): text size grows,naive (P scans),800,5.238
+Searching (60 patterns): text size grows,Aho-Corasick (1 scan),800,11.659
+Searching (60 patterns): text size grows,naive (P scans),1600,10.281
+Searching (60 patterns): text size grows,Aho-Corasick (1 scan),1600,21.618
+Searching (60 patterns): text size grows,naive (P scans),3200,19.909
+Searching (60 patterns): text size grows,Aho-Corasick (1 scan),3200,43.958
+Searching (fixed text): number of patterns grows,naive O(P*n),50,5.83
+Searching (fixed text): number of patterns grows,Aho-Corasick O(n+z),50,19.661
+Searching (fixed text): number of patterns grows,naive O(P*n),200,23.904
+Searching (fixed text): number of patterns grows,Aho-Corasick O(n+z),200,21.132
+Searching (fixed text): number of patterns grows,naive O(P*n),800,94.0
+Searching (fixed text): number of patterns grows,Aho-Corasick O(n+z),800,23.245
+Searching (fixed text): number of patterns grows,naive O(P*n),1600,189.801
+Searching (fixed text): number of patterns grows,Aho-Corasick O(n+z),1600,24.093
+Searching (fixed text): number of patterns grows,naive O(P*n),3200,383.595
+Searching (fixed text): number of patterns grows,Aho-Corasick O(n+z),3200,24.124
+Sorting: insertion O(n^2) vs merge sort O(n log n),insertion sort,250,0.756
+Sorting: insertion O(n^2) vs merge sort O(n log n),merge sort (ours),250,0.426
+Sorting: insertion O(n^2) vs merge sort O(n log n),built-in sorted,250,0.012
+Sorting: insertion O(n^2) vs merge sort O(n log n),insertion sort,500,3.241
+Sorting: insertion O(n^2) vs merge sort O(n log n),merge sort (ours),500,0.955
+Sorting: insertion O(n^2) vs merge sort O(n log n),built-in sorted,500,0.046
+Sorting: insertion O(n^2) vs merge sort O(n log n),insertion sort,1000,13.757
+Sorting: insertion O(n^2) vs merge sort O(n log n),merge sort (ours),1000,2.077
+Sorting: insertion O(n^2) vs merge sort O(n log n),built-in sorted,1000,0.08
+Sorting: insertion O(n^2) vs merge sort O(n log n),insertion sort,2000,56.731
+Sorting: insertion O(n^2) vs merge sort O(n log n),merge sort (ours),2000,4.682
+Sorting: insertion O(n^2) vs merge sort O(n log n),built-in sorted,2000,0.188
+Sorting: insertion O(n^2) vs merge sort O(n log n),insertion sort,4000,228.601
+Sorting: insertion O(n^2) vs merge sort O(n log n),merge sort (ours),4000,10.098
+Sorting: insertion O(n^2) vs merge sort O(n log n),built-in sorted,4000,0.435
+Max-risk window: O(n^2) vs O(n log n) vs O(n),brute force,200,0.691
+Max-risk window: O(n^2) vs O(n log n) vs O(n),divide & conquer,200,0.308
+Max-risk window: O(n^2) vs O(n log n) vs O(n),Kadane (DP),200,0.013
+Max-risk window: O(n^2) vs O(n log n) vs O(n),brute force,400,3.064
+Max-risk window: O(n^2) vs O(n log n) vs O(n),divide & conquer,400,0.655
+Max-risk window: O(n^2) vs O(n log n) vs O(n),Kadane (DP),400,0.025
+Max-risk window: O(n^2) vs O(n log n) vs O(n),brute force,800,12.412
+Max-risk window: O(n^2) vs O(n log n) vs O(n),divide & conquer,800,1.328
+Max-risk window: O(n^2) vs O(n log n) vs O(n),Kadane (DP),800,0.047
+Max-risk window: O(n^2) vs O(n log n) vs O(n),brute force,1600,52.133
+Max-risk window: O(n^2) vs O(n log n) vs O(n),divide & conquer,1600,2.768
+Max-risk window: O(n^2) vs O(n log n) vs O(n),Kadane (DP),1600,0.092
+Max-risk window: O(n^2) vs O(n log n) vs O(n),brute force,3200,201.911
+Max-risk window: O(n^2) vs O(n log n) vs O(n),divide & conquer,3200,5.847
+Max-risk window: O(n^2) vs O(n log n) vs O(n),Kadane (DP),3200,0.187
+Max-flow (claim-evidence matching),Ford-Fulkerson (dfs),50,0.824
+Max-flow (claim-evidence matching),Edmonds-Karp (bfs),50,1.682
+Max-flow (claim-evidence matching),networkx,50,1.943
+Max-flow (claim-evidence matching),Ford-Fulkerson (dfs),100,2.417
+Max-flow (claim-evidence matching),Edmonds-Karp (bfs),100,6.599
+Max-flow (claim-evidence matching),networkx,100,3.615
+Max-flow (claim-evidence matching),Ford-Fulkerson (dfs),200,9.606
+Max-flow (claim-evidence matching),Edmonds-Karp (bfs),200,26.047
+Max-flow (claim-evidence matching),networkx,200,7.708
+Max-flow (claim-evidence matching),Ford-Fulkerson (dfs),400,45.026
+Max-flow (claim-evidence matching),Edmonds-Karp (bfs),400,115.273
+Max-flow (claim-evidence matching),networkx,400,15.692
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),0/1 DP,50,1.844
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),fractional greedy,50,0.11
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),0/1 DP,100,3.466
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),fractional greedy,100,0.227
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),0/1 DP,200,6.302
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),fractional greedy,200,0.496
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),0/1 DP,400,13.553
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),fractional greedy,400,1.131
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),0/1 DP,800,26.26
+Knapsack (W=300): DP O(nW) vs greedy O(n log n),fractional greedy,800,2.513
